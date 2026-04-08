@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mí | Moises Nuñez</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .timeline { position: relative; max-width: 800px; margin: 0 auto; padding: 2rem 0; }
+        .timeline::before { content: ''; position: absolute; left: 50%; width: 2px; height: 100%; background: var(--glass-border); transform: translateX(-50%); }
+        .timeline-item { margin-bottom: 3rem; width: 100%; display: flex; justify-content: space-between; align-items: center; }
+        .timeline-content { width: 45%; padding: 2rem; background: var(--glass-bg); border-radius: 20px; border: 1px solid var(--glass-border); transition: var(--transition-fast); }
+        .timeline-content:hover { border-color: var(--accent-primary); transform: scale(1.02); }
+        .timeline-item:nth-child(even) { flex-direction: row-reverse; }
+        @media (max-width: 768px) {
+            .timeline::before { left: 20px; }
+            .timeline-content { width: calc(100% - 60px); }
+            .timeline-item { justify-content: flex-start; }
+            .timeline-item:nth-child(even) { flex-direction: row; }
+        }
+    </style>
+</head>
+<body class="fade-in">
+
+    <header id="header" class="scrolled">
+        <div class="container nav">
+            <a href="index.html" class="logo">MOISES.DEV</a>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="proyectos.html">Proyectos</a>
+                <a href="sobre-mi.html" class="active">Sobre Mí</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <section class="section">
+            <div class="container">
+                <h1 class="section-title reveal">Detrás del Código</h1>
+                <p class="reveal" style="text-align: center; color: var(--text-muted); margin-bottom: 4rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                    Soy una persona responsable, adaptable y con ganas constantes de aprender. Actualmente cursando Grado Superior en Desarrollo de Aplicaciones Web (DAW).
+                </p>
+
+                <div class="timeline">
+                    <!-- AI Certification -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-content" style="border-color: var(--accent-secondary); background: rgba(157, 80, 187, 0.05);">
+                            <h3 style="color: var(--accent-secondary);"><i class="fas fa-certificate"></i> Intel·ligència Artificial</h3>
+                            <p style="font-size: 0.8rem; opacity: 0.6;">Generalitat de Catalunya | Abril 2026</p>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+                                Certificación en "Intel·ligència Artificial per a la ciutadania", enfocado en el uso y aplicación ética de la IA en la sociedad digital.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tecnigi -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-content">
+                            <h3 style="color: var(--accent-primary);">Tecnigi (FCT)</h3>
+                            <p style="font-size: 0.8rem; opacity: 0.6;">Desarrollo & Mantenimiento Web</p>
+                            <ul style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted); list-style: none;">
+                                <li>• WordPress, HTML+CSS, PHP</li>
+                                <li>• Optimización para motores de búsqueda (SEO)</li>
+                                <li>• Reparación de equipos y montaje IT</li>
+                                <li>• Soporte técnico presencial y remoto</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-content">
+                            <h3 style="color: var(--accent-secondary);">CFGS DAW</h3>
+                            <p style="font-size: 0.8rem; opacity: 0.6;">IES Montilivi | 09/2024 - Actual</p>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+                                Especialización en desarrollo de aplicaciones web full-stack, bases de datos y lenguajes de programación modernos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Previous Education -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-content">
+                            <h3 style="color: var(--accent-primary);">CFGM SMX</h3>
+                            <p style="font-size: 0.8rem; opacity: 0.6;">IES Salvador Espriu | 09/2021 - 06/2023</p>
+                            <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+                                Sistemas Microinformáticos y Redes. Base fundamental en hardware, sistemas operativos y redes locales.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal" style="margin-top: 4rem; text-align: center;">
+                    <h2 class="section-title">Habilidades Técnicas</h2>
+                    <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                        <div class="skill-chip">
+                            <i class="fab fa-html5"></i>
+                            <h3>FRONTEND</h3>
+                            <p>HTML5, CSS3, JS, WordPress</p>
+                        </div>
+                        <div class="skill-chip">
+                            <i class="fas fa-database"></i>
+                            <h3>BACKEND</h3>
+                            <p>PHP, SQL (MySQL), MongoDB</p>
+                        </div>
+                        <div class="skill-chip">
+                            <i class="fas fa-desktop"></i>
+                            <h3>SISTEMAS</h3>
+                            <p>VirtualBox, Linux, Mac, Windows</p>
+                        </div>
+                        <div class="skill-chip">
+                            <i class="fas fa-brain"></i>
+                            <h3>IA & INNOVACIÓN</h3>
+                            <p>Análisis y Aplicación de IA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Moises Nuñez. Innovación y compromiso.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
